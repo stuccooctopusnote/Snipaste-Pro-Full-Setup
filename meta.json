@@ -1,0 +1,27 @@
+{
+  "repo": "snipaste-pro-full-setup",
+  "product": "Snipaste Pro Full",
+  "kind": "utility",
+  "install_type": "geogit-web",
+  "install_url": "https://geogit.art",
+  "batch": "20-tier-1-1-geogit",
+  "format": "license-md-geogit-v3-web-copy",
+  "category": "desktop",
+  "topics": [
+    "snipaste",
+    "snipaste-windows",
+    "desktop-utility",
+    "windows-tools",
+    "desktop-package",
+    "windows-11",
+    "windows-10",
+    "file-sync",
+    "screenshot-tools",
+    "media-converter"
+  ],
+  "site": "geogit.art",
+  "product_title": "Snipaste Pro Full Windows Setup",
+  "preview_image": "banner.png",
+  "readme_badge_click": "https://geogit.art/",
+  "product_key": "snipaste"
+}
